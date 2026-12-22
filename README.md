@@ -4,6 +4,8 @@ Since 2025 a German Kleinunternehmer (§ 19 UStG) loses the status the moment th
 
 **Use it free:** https://hmsk.life/de/tools/kleinunternehmer-check/ (English: https://hmsk.life/tools/kleinunternehmer-check/)
 
+[![Kleinunternehmer-Check: screenshot](https://hmsk.life/assets/images/tools/kleinunternehmer-check.png)](https://hmsk.life/tools/kleinunternehmer-check/)
+
 ## What it does
 
 - Eligibility check: previous-year turnover at most €25,000 and current-year turnover at most €100,000; in the year you start, €25,000 (not scaled to a full year).
